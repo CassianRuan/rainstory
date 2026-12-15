@@ -1,0 +1,28 @@
+{
+  "base_url": "https://zentao.example.com",
+  "account": "your-account",
+  "password": "your-password",
+  "token": "",
+  "work_start": "09:00",
+  "min_total_hours": 8.5,
+  "max_total_hours": 13.0,
+  "hours_step": 0.5,
+  "work_note": "{task} - 业务开发",
+  "last_use": {
+    "mode": "now",
+    "cmd": "",
+    "value": ""
+  },
+  "task_filter": {
+    "include_keywords": ["需求", "功能", "开发", "联调", "接口", "业务"],
+    "exclude_keywords": ["周会", "例会", "站会", "培训", "学习", "团建", "行政", "请假"],
+    "task_ids": []
+  },
+  "endpoints": {
+    "token": "/api.php/v1/tokens",
+    "me": "/api.php/v1/user",
+    "my_tasks": "/api.php/v1/my/tasks",
+    "today_efforts": "/api.php/v1/my/efforts",
+    "add_effort": "/api.php/v1/tasks/{task_id}/efforts"
+  }
+}
